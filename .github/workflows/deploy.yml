@@ -29,4 +29,5 @@ jobs:
         kubectl apply -f k8s/app-config.yml
         kubectl apply -f k8s/frontend-pvc.yml
         kubectl apply -f k8s/frontend-deployment-pvc.yml
+        kubectl apply -f k8s/frontend-service.yml
         kubectl cp index.html $(kubectl get pods -l app=frontend-td-app -o jsonpath="{.items[0].metadata.name}"):/usr/share/nginx/html/index.html
