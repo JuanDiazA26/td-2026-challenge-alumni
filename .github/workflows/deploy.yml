@@ -6,7 +6,7 @@ on:
       - main
 
 env:
-  GKE_CLUSTER: ${{ vars.GCP_PROJECT }}
+  GKE_CLUSTER: ${{ vars.GCP_CLUSTER }}
   GKE_ZONE: ${{ vars.GCP_ZONE }}
 
 jobs:
